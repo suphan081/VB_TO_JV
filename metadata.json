@@ -1,0 +1,5 @@
+{
+  "name": "VB to Java Syntax Converter",
+  "description": "A developer tool simulator that converts Visual Basic code blocks to Java syntax using a customizable JSON mapping configuration.",
+  "requestFramePermissions": []
+}
